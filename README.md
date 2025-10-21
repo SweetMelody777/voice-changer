@@ -12,7 +12,7 @@
     - etc
   - some bugfixs:
     - RVC: crepe fail to estimate f0
-    - RVC: fallback from half-precision when half-precision failed.
+    - RVC: fallback from half-precision when half-precision failed. 
     - etc 
 
 - v.1.5.3.9
